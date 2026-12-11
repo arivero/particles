@@ -31,9 +31,9 @@ idea is that it could be justified by some other kind of composites.
 [blog:Notes on 84](/blog/recopilando-y-poniendo-orden-en-84/)
 
 Supergravity, or the M-theory, contains two dual objects of 84 components: the Ramond fields of the M2-brane and the M5-brane. 
-On the other hand, the standard models fermions total 96 degrees of freedom, but if we look at their Dirac masses 
-then we can say that 84 of them have zero mass and 12 of them, the ones of the top quark, have mass of the order of the electroweak scale.
-And if we look at the Majorana masses, we can say that 84 have zero mass and 12 of them, the ones of the three right neutrinos, have non null Majorana mass (of the order of Planck/gravity scale?)
+With three sterile neutrinos the free quadratic theory has 96 on-shell fermion states. Turning on only a rank-one top Yukawa leaves 84 massless states. Three sterile Majorana masses alone leave 90. A full-rank neutrino Dirac block gives an 84-state kernel in the neutral-only mass limit and a 90-state band between the light and heavy thresholds.
+
+[Which fermion masses leave 84 states?](mass-bands.md) derives the projectors, mass bounds and electric-charge test for the geometric proposal. [PDF](mass-bands.pdf) · [Reproduce the matrix examples](check_mass_bands.py)
 
 So it would be very interesting to produce a mass protection symmetry related to the Ramond fields, where the duality
 should translate to one or other kind of mass terms.
