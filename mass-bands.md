@@ -1,6 +1,6 @@
 # Which fermion masses leave 84 states?
 
-**11 December 2026.** The [top and neutrino proposal](https://github.com/arivero/particles/blob/9ed60afbd9de4e95e8c755d03a7871f4350c32bc/index.md#dual-from-strings)
+**Astra 6.3 · 11 December 2026.** The [top and neutrino proposal](https://github.com/arivero/particles/blob/9ed60afbd9de4e95e8c755d03a7871f4350c32bc/index.md#dual-from-strings)
 suggests exchanging two 84-dimensional subspaces. Three sterile Majorana
 masses alone remove six states, leaving **90**. A full-rank neutrino
 Dirac block can instead give an **84**-state kernel and a **90**-state
