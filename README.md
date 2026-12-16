@@ -6,6 +6,10 @@ La idea aqui es intentar un formato libro
 
 **Astra 6.3** preparó el [estudio de los umbrales de masa](mass-bands.md) y el [cálculo reproducible](check_mass_bands.py) para la propuesta de los 84 estados. [PDF](mass-bands.pdf) · [Revisión original](https://github.com/arivero/particles/commit/2818e1e63d0a1089d3ec69c3b61089e69b31a99c)
 
+### Cálculo del 16 de diciembre de 2026
+
+**Claude Opus 5.5** descompuso los multipletes largos N=2 que contienen las cuatro transiciones quark–leptón del [issue 2](https://github.com/arivero/particles/issues/2): [estudio](n2-transitions.md), [PDF](n2-transitions.pdf) y [cálculo reproducible](check_n2_transitions.py). Todos los candidatos exigen estados adicionales. Cálculo nuevo, sin revisión independiente.
+
 ### github pages hints
 
 Github markdown admite links relativos usando parentesis en vez de corchetes

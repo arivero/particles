@@ -38,6 +38,10 @@ With three sterile neutrinos the free quadratic theory has 96 on-shell fermion s
 So it would be very interesting to produce a mass protection symmetry related to the Ramond fields, where the duality
 should translate to one or other kind of mass terms.
 
+### quark and lepton transitions in one N=2 multiplet
+
+[Which states complete the N=2 quark and lepton transitions?](n2-transitions.md) places the four arrows $[ud]\to\bar d$, $[dd]\to\bar u$, $M^-\to e^-$, $M^0\to\nu$ in long massive N=2 multiplets with $R=B-L$. Every candidate needs extra states; only the neutral supercharge survives electromagnetic gauging, and it fixes the ratio $|M^-\to e^-|^2:|M^0\to\nu|^2=2:1$. New calculation, unreviewed. [PDF](n2-transitions.pdf) · [Reproduce](check_n2_transitions.py)
+
 ## number of generations
 
 the sBootstrap justifies it.
