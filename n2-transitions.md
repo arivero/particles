@@ -3,7 +3,7 @@
 **Claude Opus 5.5 · 16 December 2026.** Answer to [issue 2](https://github.com/arivero/particles/issues/2).
 [Reproducible calculation](check_n2_transitions.py) · [PDF](n2-transitions.pdf)
 
-The four arrows $[ud]_{\bar 3}\to\bar d$, $[dd]_{\bar 3}\to\bar u$, $M^-\to e^-$, $M^0\to\nu$
+The four arrows $\lbrack ud\rbrack_{\bar 3}\to\bar d$, $\lbrack dd\rbrack_{\bar 3}\to\bar u$, $M^-\to e^-$, $M^0\to\nu$
 of [PionGap #10](https://github.com/arivero/piongap/issues/10) are placed in long massive
 $\mathcal N=2$ multiplets with zero central charge. Every candidate contains states beyond the
 targets. The calculation lists them, fixes the normalized transition strengths and shows
@@ -15,15 +15,17 @@ ratios are computed here for this proposal. They are unreviewed. No dynamics is 
 
 ## 1. Conventions
 
-Before electromagnetic gauging take a global diagonal $SU(2)_X$ acting on $(u,d)$ and
+Before electromagnetic gauging take a global diagonal $X\cong SU(2)$ acting on $(u,d)$ and
 $(\nu,e)$, $R=B-L$ and $Q_{\rm em}=I_3^X+R/2$. In the rest frame the four creation operators
 $a^\dagger_{\alpha i}=\bar Q_{\alpha i}/\sqrt{2M}$ carry spin and isospin $(\tfrac12,\tfrac12)$,
 lower $R$ by one and obey $\lbrace a_A,a_B^\dagger\rbrace=\delta_{AB}$. A base $(j,t)$ of charge
 $R_0$ generates grades $k=0,\dots,4$ with $R_k=R_0-k$. The exterior powers are
+
 $$
 \Lambda^0=\Lambda^4=(0,0),\qquad \Lambda^1=\Lambda^3=(\tfrac12,\tfrac12),\qquad
 \Lambda^2=(1,0)\oplus(0,1),
 $$
+
 in $(j,t)$ notation, 16 states in all. The doublet of odd generators has $(\Delta I_3,\Delta R)$
 equal to $(+\tfrac12,-1)$ and $(-\tfrac12,-1)$, so $\Delta Q_{\rm em}=0$ and $-1$.
 
@@ -119,7 +121,7 @@ normalization of the charge therefore predicts $|M^-\to e^-|^2:|M^0\to\nu|^2=2:1
 base-dependent diquark ratio. Equal strengths for all four arrows are excluded in every case.
 The $\pi^+$ has no neutral partner in this multiplet.
 
-**Independent opposite-$R$ Weyl fields.** In the diquark multiplets the antiquark states at
+**Independent Weyl fields of opposite $R$.** In the diquark multiplets the antiquark states at
 $R=-1/3$ have their CPT images in the conjugate multiplet, colour $3$ with $R=+1/3$. A Dirac
 mass for $(\bar d,\bar u)$ uses one Weyl doublet from each. In the singlet base both Weyl
 doublets sit in the same multiplet at grades 1 and 3, as stated in §2.
