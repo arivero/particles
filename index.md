@@ -35,6 +35,8 @@ With three sterile neutrinos the free quadratic theory has 96 on-shell fermion s
 
 [Which fermion masses leave 84 states?](mass-bands.md) derives the projectors, mass bounds and electric-charge test for the geometric proposal. [PDF](mass-bands.pdf) · [Reproduce the matrix examples](check_mass_bands.py)
 
+[How much does electric charge mix the geometric 84?](charge-mixing.md) gives the sharp mixing bound inside a 128-dimensional spinor. An independent family symmetry protects the neutral 84 and requires three equal Dirac masses. [PDF](charge-mixing.pdf) · [Exact checks](check_charge_mixing.py)
+
 So it would be very interesting to produce a mass protection symmetry related to the Ramond fields, where the duality
 should translate to one or other kind of mass terms.
 

@@ -14,6 +14,8 @@ La idea aqui es intentar un formato libro
 
 [La carga neutra y la separación de masas](neutral-mass.md) · [PDF](neutral-mass.pdf) · [Cálculo](check_neutral_mass.py). Para conservar las cuatro amplitudes normalizadas se necesitan doce estados en el sector leptónico y al menos veinte por color en el de los diquarks, antes de completar por CPT. Falta derivar la dinámica.
 
+[La carga eléctrica y los 84 estados](charge-mixing.md) · [PDF](charge-mixing.pdf) · [Cálculo](check_charge_mixing.py). La carga mezcla necesariamente los sectores de 44 y 84 estados en el espinor de Spin(16). Una simetría familiar independiente protege el espectro de 84 estados sin neutrinos y exige tres masas de Dirac iguales en ese límite.
+
 ### github pages hints
 
 Github markdown admite links relativos usando parentesis en vez de corchetes
