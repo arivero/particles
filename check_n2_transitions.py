@@ -43,10 +43,6 @@ def creation(a_index):
 
 ADAG = [creation(n) for n in range(4)]
 A = [x.T for x in ADAG]
-for p, q in product(range(4), repeat=2):
-    anti = A[p] @ ADAG[q] + ADAG[q] @ A[p]
-    assert np.allclose(anti, np.eye(NF)*(p == q))
-
 SIG = spin_matrices(1)
 FOCK_SPIN = [sum(ADAG[MODES.index((al, i))] @ A[MODES.index((be, i))]*SIG[c][al, be]
                  for al in (0, 1) for be in (0, 1) for i in (0, 1)) for c in range(3)]
@@ -145,38 +141,8 @@ def check_number_operators(m):
     """Both orders: sum a^dag a = k and sum a a^dag = 4-k on grade k."""
     n_op = sum(x @ x.T for x in m.adag)
     nbar = sum(x.T @ x for x in m.adag)
-    assert np.allclose(np.diag(n_op), m.grade) and np.allclose(n_op, np.diag(m.grade))
+    assert np.allclose(n_op, np.diag(m.grade))
     assert np.allclose(nbar, np.diag(4 - m.grade))
-
-
-# 1. Scalar singlet base, R0 = 2: pions, lepton doublet, vector, R = +-2 scalars.
-singlet = Multiplet(0, 0)
-check_number_operators(singlet)
-rows = show("Scalar singlet", singlet, Fr(2))
-assert [(k, j2, t2) for k, j2, t2, *_ in rows] == [
-    (0, 0, 0), (1, 1, 1), (2, 0, 2), (2, 2, 0), (3, 1, 1), (4, 0, 0)]
-pion, vector, lepton = (2, 0, 2), (2, 2, 0), (3, 1, 1)
-up_pi = singlet.strength(pion, lepton)
-up_v = singlet.strength(vector, lepton)
-down_pi = singlet.strength(lepton, pion, lower=True)
-down_v = singlet.strength(lepton, vector, lower=True)
-print(f"  pion -> lepton {up_pi:.6f}, vector -> lepton {up_v:.6f}")
-print(f"  lepton -> pion {down_pi:.6f}, lepton -> vector {down_v:.6f}")
-assert np.isclose(up_pi, 2) and np.isclose(up_v, 2)
-assert np.isclose(down_pi, 1.5) and np.isclose(down_v, 1.5)
-full, kept = trq2(rows), trq2(rows, {pion, lepton})
-print(f"  tr Q^2 full {full}, pions+leptons {kept}, others {full - kept}")
-assert (full, kept) == (8, 4)
-
-# Neutral and charged supercharge components (Delta I3, Delta R, Delta Q).
-for di3, name in ((HALF, "neutral"), (-HALF, "charged")):
-    print(f"  {name} generator: Delta I3={di3}, Delta R=-1, Delta Q={di3 - HALF}")
-NEUTRAL = {"pi- -> e-": singlet.neutral(pion, -1, lepton),
-           "pi0 -> nu": singlet.neutral(pion, 0, lepton),
-           "pi+ -> any": singlet.neutral(pion, 1, lepton),
-           "V0 -> nu": singlet.neutral(vector, 0, lepton)}
-print("  neutral generator only:", {k: round(float(v), 6) for k, v in NEUTRAL.items()})
-assert np.allclose(list(NEUTRAL.values()), [2, 1, 0, 1])
 
 
 # 2. Diquarks (0,0)+(1,1) at grade k with R=2/3, antiquarks (1/2,1/2) at k+1.
@@ -214,13 +180,51 @@ EXPECTED = {"(0,1) grade 2": ((1, Fr(2, 3)), (Fr(184, 3), Fr(74, 9))),
             "(1/2,1/2) grade 3": ((Fr(1, 2), 1), (Fr(832, 9), Fr(74, 9)))}
 
 
-cases = {}
-cases["(0,1) grade 2"] = diquark_case("Base (0,1), diquarks at grade 2", 0, 2, 2)
-cases["(1,0) grade 2"] = diquark_case("Base (1,0), diquarks at grade 2", 2, 0, 2)
-cases["(1/2,1/2) grade 1"] = diquark_case("Base (1/2,1/2), diquarks at grade 1", 1, 1, 1)
-cases["(1/2,1/2) grade 3"] = diquark_case("Base (1/2,1/2), diquarks at grade 3", 1, 1, 3)
-for key, (m, _, neut, traces) in cases.items():
-    assert m.dim == (48 if key.startswith("(0") or key.startswith("(1,") else 64)
-    assert np.allclose(neut, [float(x) for x in EXPECTED[key][0]])
-    assert traces == EXPECTED[key][1]
-print("\nAll N=2 multiplet checks pass")
+def main():
+    for p, q in product(range(4), repeat=2):
+        anti = A[p] @ ADAG[q] + ADAG[q] @ A[p]
+        assert np.allclose(anti, np.eye(NF)*(p == q))
+
+    # 1. Scalar singlet base, R0 = 2: pions, lepton doublet, vector, R = +-2 scalars.
+    singlet = Multiplet(0, 0)
+    check_number_operators(singlet)
+    rows = show("Scalar singlet", singlet, Fr(2))
+    assert [(k, j2, t2) for k, j2, t2, *_ in rows] == [
+        (0, 0, 0), (1, 1, 1), (2, 0, 2), (2, 2, 0), (3, 1, 1), (4, 0, 0)]
+    pion, vector, lepton = (2, 0, 2), (2, 2, 0), (3, 1, 1)
+    up_pi = singlet.strength(pion, lepton)
+    up_v = singlet.strength(vector, lepton)
+    down_pi = singlet.strength(lepton, pion, lower=True)
+    down_v = singlet.strength(lepton, vector, lower=True)
+    print(f"  pion -> lepton {up_pi:.6f}, vector -> lepton {up_v:.6f}")
+    print(f"  lepton -> pion {down_pi:.6f}, lepton -> vector {down_v:.6f}")
+    assert np.isclose(up_pi, 2) and np.isclose(up_v, 2)
+    assert np.isclose(down_pi, 1.5) and np.isclose(down_v, 1.5)
+    full, kept = trq2(rows), trq2(rows, {pion, lepton})
+    print(f"  tr Q^2 full {full}, pions+leptons {kept}, others {full - kept}")
+    assert (full, kept) == (8, 4)
+
+    # Neutral and charged supercharge components (Delta I3, Delta R, Delta Q).
+    for di3, name in ((HALF, "neutral"), (-HALF, "charged")):
+        print(f"  {name} generator: Delta I3={di3}, Delta R=-1, Delta Q={di3 - HALF}")
+    NEUTRAL = {"pi- -> e-": singlet.neutral(pion, -1, lepton),
+               "pi0 -> nu": singlet.neutral(pion, 0, lepton),
+               "pi+ -> any": singlet.neutral(pion, 1, lepton),
+               "V0 -> nu": singlet.neutral(vector, 0, lepton)}
+    print("  neutral generator only:", {k: round(float(v), 6) for k, v in NEUTRAL.items()})
+    assert np.allclose(list(NEUTRAL.values()), [2, 1, 0, 1])
+
+    cases = {}
+    cases["(0,1) grade 2"] = diquark_case("Base (0,1), diquarks at grade 2", 0, 2, 2)
+    cases["(1,0) grade 2"] = diquark_case("Base (1,0), diquarks at grade 2", 2, 0, 2)
+    cases["(1/2,1/2) grade 1"] = diquark_case("Base (1/2,1/2), diquarks at grade 1", 1, 1, 1)
+    cases["(1/2,1/2) grade 3"] = diquark_case("Base (1/2,1/2), diquarks at grade 3", 1, 1, 3)
+    for key, (m, _, neut, traces) in cases.items():
+        assert m.dim == (48 if key.startswith("(0") or key.startswith("(1,") else 64)
+        assert np.allclose(neut, [float(x) for x in EXPECTED[key][0]])
+        assert traces == EXPECTED[key][1]
+    print("\nAll N=2 multiplet checks pass")
+
+
+if __name__ == "__main__":
+    main()

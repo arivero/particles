@@ -1,13 +1,9 @@
 """Finite CAR closure, copied-endpoint tests and mass splitting. Python 3, NumPy."""
 from collections import Counter
-import contextlib
 from fractions import Fraction as F
-import io
 import numpy as np
 
-# The original script runs its checks and prints the full N=2 tables at import.
-with contextlib.redirect_stdout(io.StringIO()):
-    from check_n2_transitions import Multiplet
+from check_n2_transitions import Multiplet
 
 
 def span(*arrays):
