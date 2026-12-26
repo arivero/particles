@@ -46,6 +46,8 @@ should translate to one or other kind of mass terms.
 
 [Which extra states can an exact neutral charge lift?](neutral-mass.md) gives the smallest invariant spaces for the four arrows, including the adjoints, and bounds the breaking required to remove the partners. [PDF](neutral-mass.pdf) · [Checks](check_neutral_mass.py)
 
+[How much breaking must one state see?](neutral-response.md) derives the smallest possible maximum response. For equal diquark gaps a mixture with one common antiquark doublet predicts a $2:1$ strength ratio at the optimum. [PDF](neutral-response.pdf) · [Checks](check_response.py)
+
 ## number of generations
 
 the sBootstrap justifies it.
