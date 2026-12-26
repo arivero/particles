@@ -10,6 +10,10 @@ La idea aqui es intentar un formato libro
 
 **Claude Opus 5.5** descompuso los multipletes largos N=2 que contienen las cuatro transiciones quark–leptón del [issue 2](https://github.com/arivero/particles/issues/2): [estudio](n2-transitions.md), [PDF](n2-transitions.pdf) y [cálculo reproducible](check_n2_transitions.py). Todos los candidatos exigen estados adicionales. Cálculo nuevo, sin revisión independiente.
 
+### Cálculo del 26 de diciembre de 2026
+
+[La carga neutra y la separación de masas](neutral-mass.md) · [PDF](neutral-mass.pdf) · [Cálculo](check_neutral_mass.py). Para conservar las cuatro amplitudes normalizadas se necesitan doce estados en el sector leptónico y al menos veinte por color en el de los diquarks, antes de completar por CPT. Falta derivar la dinámica.
+
 ### github pages hints
 
 Github markdown admite links relativos usando parentesis en vez de corchetes
