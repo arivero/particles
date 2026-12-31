@@ -26,6 +26,8 @@ Koide formula for leptons is not really empirical, it is deriver from an abandon
 the formula for charged leptons. We have found it to be good enough for quark sequences, and then a main
 idea is that it could be justified by some other kind of composites.
 
+[Four relations for five flavours](five-flavours.md) gives the common-scale mass ratios and the Cabibbo angle in terms of $m_b/m_s$. A five-cycle on the endpoint responses gives a conditional way to fix the remaining angle. [PDF](five-flavours.pdf) · [Reproduce the calculation](check_five_flavours.py)
+
 ### dual from strings
 
 [blog:Notes on 84](/blog/recopilando-y-poniendo-orden-en-84/)

@@ -18,6 +18,10 @@ La idea aqui es intentar un formato libro
 
 [La carga eléctrica y los 84 estados](charge-mixing.md) · [PDF](charge-mixing.pdf) · [Cálculo](check_charge_mixing.py). La carga mezcla necesariamente los sectores de 44 y 84 estados en el espinor de Spin(16). Una simetría familiar independiente protege el espectro de 84 estados sin neutrinos y exige tres masas de Dirac iguales en ese límite.
 
+### Cálculo del 31 de diciembre de 2026
+
+[Cuatro relaciones para cinco sabores y la simetría de orden cinco](five-flavours.md) · [PDF](five-flavours.pdf) · [Cálculo reproducible](check_five_flavours.py). A escala común, un solo cociente de masas determina los otros tres y el ángulo de Cabibbo bajo las cuatro hipótesis. El elemento de Coxeter de $A_4$ da el polinomio del cierre a 36 grados. La selección dinámica de la fase depende de cómo se acoplen las respuestas de los extremos.
+
 ### github pages hints
 
 Github markdown admite links relativos usando parentesis en vez de corchetes
