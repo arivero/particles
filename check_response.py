@@ -132,15 +132,21 @@ def physical_columns(model, k, spin):
     return S, V
 
 
-def mixture(models, spin, p, gap2):
-    from check_neutral_mass import projector
-    ops = [direct(a, b) for a, b in zip(models[0].create, models[1].create)]
+def mixed_columns(models, spin, p):
+    """Source and common endpoint columns saturating the amplitude bound."""
     s0, v0 = physical_columns(models[0], 2, spin)
     s1, v1 = physical_columns(models[1], 1, spin)
     f0, f1 = [(1, 3/2), (2/3, 1/3)][spin]
     f = (1-p)*f0 + p*f1
     S = np.vstack((np.sqrt((1-p)*f0)*s0, np.sqrt(p*f1)*s1))/np.sqrt(f)
     V = np.vstack((np.sqrt(1-p)*v0, np.sqrt(p)*v1))
+    return S, V, f
+
+
+def mixture(models, spin, p, gap2):
+    from check_neutral_mass import projector
+    ops = [direct(a, b) for a, b in zip(models[0].create, models[1].create)]
+    S, V, f = mixed_columns(models, spin, p)
     T = projector(S)+projector(V)
     identity = np.eye(len(T))
     assert np.allclose(T@T, T)

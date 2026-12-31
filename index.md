@@ -50,6 +50,8 @@ should translate to one or other kind of mass terms.
 
 [How much breaking must one state see?](neutral-response.md) derives the smallest possible maximum response. For equal diquark gaps a mixture with one common antiquark doublet predicts a $2:1$ strength ratio at the optimum. [PDF](neutral-response.pdf) · [Checks](check_response.py)
 
+[What does the two-to-one response count?](source-response.md) connects the diquark strengths to the repeated rows in the five-flavour calculation. Three scalar shifts leave the number of channels ambiguous. A spin probe resolves the antisymmetric combination with strength $4/7$ at the equal-gap minimum. [PDF](source-response.pdf) · [Checks](check_source_response.py)
+
 ## number of generations
 
 the sBootstrap justifies it.

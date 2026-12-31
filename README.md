@@ -22,6 +22,8 @@ La idea aqui es intentar un formato libro
 
 [Cuatro relaciones para cinco sabores y la simetría de orden cinco](five-flavours.md) · [PDF](five-flavours.pdf) · [Cálculo reproducible](check_five_flavours.py). A escala común, un solo cociente de masas determina los otros tres y el ángulo de Cabibbo bajo las cuatro hipótesis. El elemento de Coxeter de $A_4$ da el polinomio del cierre a 36 grados. La selección dinámica de la fase depende de cómo se acoplen las respuestas de los extremos.
 
+[¿Qué cuenta la respuesta dos a uno?](source-response.md) · [PDF](source-response.pdf) · [Cálculo reproducible](check_source_response.py). Tres desplazamientos de energía dan la misma respuesta para dos canales iguales que para uno de amplitud $\sqrt{2}$ veces mayor. En el modelo finito, una sonda de espín distingue las dos proyecciones y da $4/7$ en la combinación antisimétrica.
+
 ### github pages hints
 
 Github markdown admite links relativos usando parentesis en vez de corchetes
