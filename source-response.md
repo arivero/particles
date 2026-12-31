@@ -2,15 +2,15 @@
 
 **31 December 2026 · OpenAI Codex · [Minimax calculation](neutral-response.md) · [Five flavours](five-flavours.md) · [Checks](check_source_response.py) · [PDF](source-response.pdf)**
 
-The equal-gap minimum with a common antiquark doublet gives forward strengths $(d,u)=(8/7,4/7)$. Shifting three target energies reproduces the quadratic form of the repeated rows in [the five-flavour construction](five-flavours.md#11-what-remains-of-the-string-interpretation). A single stronger row gives the same answer for every scalar shift. A spin-dependent shift resolves the antisymmetric combination in the finite multiplet with squared response **$4/7$**. The two rows can describe the spin projections of one particle.
+The equal-gap minimum with a common antiquark doublet gives forward strengths $(d,u)=(8/7,4/7)$. Shifting three target energies reproduces the quadratic form of the repeated rows in [Section 11 of the five-flavour calculation](five-flavours.md). A single stronger row gives the same answer for every scalar shift. A spin-dependent shift resolves the antisymmetric combination in the finite multiplet with squared response **$4/7$**. The two rows can describe the spin projections of one particle.
 
 ## 1. Three energy shifts
 
-Work per colour with the [normalized neutral creation modes](n2-transitions.md#1-conventions) $b^\dagger_\alpha$, $\alpha=\uparrow,\downarrow$. Denote the source projectors by $S_D,S_U$ and the retained endpoint projectors by $E_D,E_U$. Write $T_{i\alpha}=E_i b^\dagger_\alpha S_i$ and $n_i=\operatorname{tr}S_i$. In the order $D,U$ the arrows are
+Work per colour with the [normalized neutral creation modes](n2-transitions.md) $b^\dagger_\alpha$, $\alpha=\uparrow,\downarrow$. Denote the source projectors by $S_D,S_U$ and the retained endpoint projectors by $E_D,E_U$. Write $T_{i\alpha}=E_i b^\dagger_\alpha S_i$ and $n_i=\operatorname{tr}S_i$. In the order $D,U$ the arrows are
 
 $$
- [ud]_{J=0}\longrightarrow\bar d,\qquad
- [dd]_{J=1}\longrightarrow\bar u,\qquad
+ \lbrack ud\rbrack_{J=0}\longrightarrow\bar d,\qquad
+ \lbrack dd\rbrack_{J=1}\longrightarrow\bar u,\qquad
  (n_D,n_U)=(1,3),\qquad \operatorname{tr}E_i=2 .
 $$
 
@@ -34,9 +34,9 @@ Consequently the coefficient of $\epsilon^2$ in the projected second spectral mo
 $$
  \begin{aligned}
  \mathcal R(x)&=\sum_{i,\alpha}\frac{1}{n_i}
-   \left\|E_i[b^\dagger_\alpha,X(x)]S_i\right\|_{\rm HS}^2\\
- &=d(x_D-x_E)^2+u(x_E-x_U)^2=x^T H x,\\
- H&=d\,aa^T+u\,bb^T,\qquad a=(1,-1,0)^T,\quad b=(0,1,-1)^T .
+   \left\lVert E_i[b^\dagger_\alpha,X(x)]S_i\right\rVert_{\rm HS}^2\cr
+ &=d(x_D-x_E)^2+u(x_E-x_U)^2=x^T H x,\cr
+ H&=d aa^T+u bb^T,\qquad a=(1,-1,0)^T,\quad b=(0,1,-1)^T .
  \end{aligned}
 $$
 
@@ -71,8 +71,8 @@ With equal Euclidean calibration $G=I$, the inner products are $a^Ta=b^Tb=2$ and
 
 $$
  L=2aa^T+bb^T=
- \begin{pmatrix}2&-2&0\\-2&3&-1\\0&-1&1\end{pmatrix},
- \qquad \operatorname{spec} L=\{0,3-\sqrt3,3+\sqrt3\}.
+ \begin{pmatrix}2&-2&0\cr -2&3&-1\cr 0&-1&1\end{pmatrix},
+ \qquad \operatorname{spec} L=\lbrace 0,3-\sqrt3,3+\sqrt3\rbrace.
 $$
 
 The traces are $\operatorname{tr}L=6$ and $\operatorname{tr}(L^2)=24$, giving $K_I=24/36=2/3$. In general
@@ -99,9 +99,9 @@ The last metric comes from $\operatorname{tr}[X(x)^2]=x_D^2+4x_E^2+3x_U^2$ on th
 Remove the common amplitude $\sqrt{4/7}$, order the two equal rows first and write
 
 $$
- A=\begin{pmatrix}a^T\\a^T\\b^T\end{pmatrix},\qquad
- B=\begin{pmatrix}\sqrt2\,a^T\\b^T\end{pmatrix},\qquad
- V=\begin{pmatrix}1/\sqrt2&0\\1/\sqrt2&0\\0&1\end{pmatrix},
+ A=\begin{pmatrix}a^T\cr a^T\cr b^T\end{pmatrix},\qquad
+ B=\begin{pmatrix}\sqrt2 a^T\cr b^T\end{pmatrix},\qquad
+ V=\begin{pmatrix}1/\sqrt2&0\cr 1/\sqrt2&0\cr 0&1\end{pmatrix},
  \qquad n=\frac{1}{\sqrt2}(1,-1,0)^T .
 $$
 
@@ -120,18 +120,18 @@ Then $A^TC_3(\tau)A=B^TC_2(\tau)B$ at every time, whereas $n^TC_3(\tau)n=g(\tau)
 In the finite multiplet, rotational covariance in matched spin bases gives
 
 $$
- \langle\bar d,s|b^\dagger_\alpha|D\rangle=\sqrt{d/2}\,\delta_{s\alpha}.
+ \langle\bar d,s|b^\dagger_\alpha|D\rangle=\sqrt{d/2} \delta_{s\alpha}.
 $$
 
-The two diagonal matrix units are orthogonal in the Hilbert–Schmidt metric. Collect the $U$ entries along their normalized Clebsch tensor with the spin average included. Up to phases the amplitudes are $\sqrt{d/2}\,a^Tx$, $\sqrt{d/2}\,a^Tx$ and $\sqrt u\,b^Tx$. At the equal-gap optimum $d/2=u$. Keeping only the $I_2/\sqrt2$ component of the $D$ spin matrix gives $B$ after removing the same common amplitude. The omitted diagonal direction is $\sigma_z/\sqrt2$.
+The two diagonal matrix units are orthogonal in the Hilbert–Schmidt metric. Collect the $U$ entries along their normalized Clebsch tensor with the spin average included. Up to phases the amplitudes are $\sqrt{d/2} a^Tx$, $\sqrt{d/2} a^Tx$ and $\sqrt u b^Tx$. At the equal-gap optimum $d/2=u$. Keeping only the $I_2/\sqrt2$ component of the $D$ spin matrix gives $B$ after removing the same common amplitude. The omitted diagonal direction is $\sigma_z/\sqrt2$.
 
 Let $P_s=|\bar d,s\rangle\langle\bar d,s|$ in the retained endpoint and allow independent shifts of $P_\uparrow,P_\downarrow$. Their difference $Y_-=(P_\uparrow-P_\downarrow)/\sqrt2=\sqrt2 E_D J_z E_D$ selects the spin axis. Define the projected currents and their relative Euclidean correlator by
 
 $$
  \begin{aligned}
- Z_{s\alpha}&=E_D[P_s,b^\dagger_\alpha]S_D=P_s b^\dagger_\alpha S_D,\\
+ Z_{s\alpha}&=E_D[P_s,b^\dagger_\alpha]S_D=P_s b^\dagger_\alpha S_D,\cr
  C_{st}(\tau)&=\sum_\alpha\langle D|Z_{s\alpha}^\dagger
-       e^{-\tau(M-m)}Z_{t\alpha}|D\rangle=\frac d2\,\delta_{st}.
+       e^{-\tau(M-m)}Z_{t\alpha}|D\rangle=\frac d2 \delta_{st}.
  \end{aligned}
 $$
 
@@ -154,19 +154,19 @@ For clarity, the [minimax problem](neutral-response.md#a-common-antiquark-line-i
 
 $$
  d+\tfrac32u\le2,\qquad
- \frac{W}{\Delta_U^2}\ge\max\{r(2-d/2),2-u\}
- \ge\max\{r(2-d/2),(2+2d)/3\}.
+ \frac{W}{\Delta_U^2}\ge\max\lbrace r(2-d/2),2-u\rbrace
+ \ge\max\lbrace r(2-d/2),(2+2d)/3\rbrace.
 $$
 
 The first two costs come from the $D$ endpoint and the $U$ source. The two neutral anticommutators give total strength two per state, of which $d/2$ and $u$ stay in the target. Equating the decreasing and increasing bounds gives
 
 $$
- d_*=\frac{12r-4}{3r+4},\qquad u_*=\frac{4(2-r)}{3r+4},\qquad
- \frac{d_*}{u_*}=\frac{3r-1}{2-r},\qquad
- \frac{W_*}{\Delta_U^2}=\frac{10r}{3r+4}.
+ d_\ast=\frac{12r-4}{3r+4},\qquad u_\ast=\frac{4(2-r)}{3r+4},\qquad
+ \frac{d_\ast}{u_\ast}=\frac{3r-1}{2-r},\qquad
+ \frac{W_\ast}{\Delta_U^2}=\frac{10r}{3r+4}.
 $$
 
-The [lifted-state bounds](neutral-response.md#a-common-antiquark-line-in-several-multiplets) establish attainment for $8/9\le r\le34/27$. Mix the grade-two base $(1,0)$ and grade-one base $(1/2,1/2)$ with squared endpoint coefficients $1-p,p$. For each arrow align the source coefficients with $v_j\sqrt{f_j}$ and normalize. This gives $d=1+p/2$, $u=(2-p)/3$, so $p_*=2(d_*-1)$. Put all lifted states at their sector threshold.
+The [lifted-state bounds](neutral-response.md#a-common-antiquark-line-in-several-multiplets) establish attainment for $8/9\le r\le34/27$. Mix the grade-two base $(1,0)$ and grade-one base $(1/2,1/2)$ with squared endpoint coefficients $1-p,p$. For each arrow align the source coefficients with $v_j\sqrt{f_j}$ and normalize. This gives $d=1+p/2$, $u=(2-p)/3$, so $p_\ast=2(d_\ast-1)$. Put all lifted states at their sector threshold.
 
 | Squared gap ratio $r$ | Choice of $p$ | $d$ | $u$ | $W/\Delta_U^2$ | $K_I$ |
 |---------------------|------------------:|------:|------:|------------:|--------:|
