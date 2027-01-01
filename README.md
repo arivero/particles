@@ -36,3 +36,13 @@ el github actions asi que habra que ver si puede funcionar o no.
 
 
 
+
+## License
+
+Text, figures, PDFs and data: CC BY 4.0 (LICENSE). Code, including
+scripts, Lean and code blocks: MIT (LICENSE-CODE). Third-party material
+keeps its own terms and is not covered. Please credit Alejandro Rivero
+and link the commit used.
+
+For CC BY 4.0, citing this repository alone is sufficient attribution to
+Alejandro Rivero. A separate name credit and commit link are optional.
